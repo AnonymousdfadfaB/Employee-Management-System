@@ -19,6 +19,7 @@ namespace EmployeeManagementSystem
         public Form1()
         {
             InitializeComponent();
+            this.AcceptButton = login_btn;
         }
 
         private void label5_Click(object sender, EventArgs e)

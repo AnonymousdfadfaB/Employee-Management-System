@@ -19,6 +19,7 @@ namespace EmployeeManagementSystem
         public RegisterForm()
         {
             InitializeComponent();
+            this.AcceptButton = signup_btn;
         }
 
         private void exit_Click(object sender, EventArgs e)
