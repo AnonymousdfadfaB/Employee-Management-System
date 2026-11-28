@@ -105,7 +105,7 @@ namespace EmployeeManagementSystem
                         cmd.ExecuteNonQuery();
                     }
 
-                    MessageBox.Show("Successfully synchronize", "Information Message", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show("Successfully synchronization", "Information Message", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
                 catch (Exception ex)
                 {
