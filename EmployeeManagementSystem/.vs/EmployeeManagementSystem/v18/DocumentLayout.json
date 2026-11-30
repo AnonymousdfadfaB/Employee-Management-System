@@ -3,11 +3,19 @@
   "WorkspaceRootPath": "C:\\Users\\picvu\\Employee-Management-System-in-CSharp\\EmployeeManagementSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{6C7DAF6B-9712-48EE-B405-C746F1E3043D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\picvu\\employee-management-system-in-csharp\\employeemanagementsystem\\employeemanagementsystem\\salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7DAF6B-9712-48EE-B405-C746F1E3043D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7DAF6B-9712-48EE-B405-C746F1E3043D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\picvu\\employee-management-system-in-csharp\\employeemanagementsystem\\employeemanagementsystem\\salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6C7DAF6B-9712-48EE-B405-C746F1E3043D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6C7DAF6B-9712-48EE-B405-C746F1E3043D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\picvu\\employee-management-system-in-csharp\\employeemanagementsystem\\employeemanagementsystem\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6C7DAF6B-9712-48EE-B405-C746F1E3043D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6C7DAF6B-9712-48EE-B405-C746F1E3043D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\picvu\\employee-management-system-in-csharp\\employeemanagementsystem\\employeemanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6C7DAF6B-9712-48EE-B405-C746F1E3043D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|C:\\Users\\picvu\\Employee-Management-System-in-CSharp\\EmployeeManagementSystem\\employeemanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6C7DAF6B-9712-48EE-B405-C746F1E3043D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -47,6 +55,31 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Salary.cs",
+              "DocumentMoniker": "C:\\Users\\picvu\\Employee-Management-System-in-CSharp\\EmployeeManagementSystem\\EmployeeManagementSystem\\Salary.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Salary.cs",
+              "ToolTip": "C:\\Users\\picvu\\Employee-Management-System-in-CSharp\\EmployeeManagementSystem\\EmployeeManagementSystem\\Salary.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Salary.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAUwG0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:13:12.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Salary.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\picvu\\Employee-Management-System-in-CSharp\\EmployeeManagementSystem\\EmployeeManagementSystem\\Salary.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Salary.cs",
+              "ToolTip": "C:\\Users\\picvu\\Employee-Management-System-in-CSharp\\EmployeeManagementSystem\\EmployeeManagementSystem\\Salary.cs [Design]",
+              "RelativeToolTip": "EmployeeManagementSystem\\Salary.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:13:10.084Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Log.cs",
               "DocumentMoniker": "C:\\Users\\picvu\\Employee-Management-System-in-CSharp\\EmployeeManagementSystem\\EmployeeManagementSystem\\Log.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem\\Log.cs",
@@ -59,7 +92,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\picvu\\Employee-Management-System-in-CSharp\\EmployeeManagementSystem\\EmployeeManagementSystem\\Form1.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem\\Form1.cs",
@@ -67,12 +100,11 @@
               "RelativeToolTip": "EmployeeManagementSystem\\Form1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T11:56:59.576Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T11:56:59.576Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Form1.Designer.cs",
               "DocumentMoniker": "C:\\Users\\picvu\\Employee-Management-System-in-CSharp\\EmployeeManagementSystem\\EmployeeManagementSystem\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem\\Form1.Designer.cs",
@@ -84,7 +116,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\picvu\\Employee-Management-System-in-CSharp\\EmployeeManagementSystem\\EmployeeManagementSystem\\Form1.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem\\Form1.cs",
@@ -95,7 +127,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "addBonus.cs [Design]",
               "DocumentMoniker": "C:\\Users\\picvu\\Employee-Management-System-in-CSharp\\EmployeeManagementSystem\\EmployeeManagementSystem\\addBonus.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem\\addBonus.cs",

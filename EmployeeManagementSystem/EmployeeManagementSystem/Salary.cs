@@ -107,7 +107,7 @@ namespace EmployeeManagementSystem
                         cmdAtt.Parameters.AddWithValue("@year", year);
                         totalWorkDays = Convert.ToDouble(cmdAtt.ExecuteScalar());
                     }
-
+                    totalWorkDays = Math.Round(totalWorkDays, 2, MidpointRounding.AwayFromZero);
                     // 4b. Lấy tổng Bonus của nhân viên này trong tháng/năm từ bảng Bonuses (nếu có)
                     decimal totalBonus = 0;
                     string bonusQuery = "SELECT ISNULL(SUM(Amount), 0) FROM Bonuses WHERE EmployeeID = @empId AND Month = @month AND Year = @year";
